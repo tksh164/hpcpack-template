@@ -102,8 +102,11 @@ resource avSet 'Microsoft.Compute/availabilitySets@2024-03-01' existing = if (!e
 resource publicIp 'Microsoft.Network/publicIPAddresses@2023-04-01' = if (createPublicIp) {
   name: '${hnName}PublicIp'
   location: resourceGroup().location
+  sku: {
+    name: 'Standard'
+  }
   properties: {
-    publicIPAllocationMethod: 'Dynamic'
+    publicIPAllocationMethod: 'Static'
     dnsSettings: {
       domainNameLabel: toLower('${hnName}${publicIpSuffix}')
     }
