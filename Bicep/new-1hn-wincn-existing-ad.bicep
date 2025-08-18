@@ -36,7 +36,7 @@ param headNodeImageResourceId string = '/subscriptions/xxx/resourceGroups/xxx/pr
 param headNodeOsDiskType DiskType = 'Premium_SSD'
 
 @description('The VM size of the head node, all available VM sizes in Azure can be found at <a href=\'https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-windows-sizes\' target=\'_blank\'>Azure VM Sizes</a>. Note that some VM sizes in the list are only available in some particular locations. Please check the availability and the price of the VM sizes at https://azure.microsoft.com/pricing/details/virtual-machines/windows/ before deployment.')
-param headNodeVMSize string = 'Standard_DS4_v2'
+param headNodeVMSize string = 'Standard_B4as_v2'
 
 @description('The name prefix of the compute nodes. It must be no more than 12 characters, begin with a letter, and contain only letters, numbers and hyphens. For example, if \'IaaSCN\' is specified, the compute node names will be \'IaaSCN000\', \'IaaSCN001\', and so on. The compute node names must be unique in the domain forest.')
 @minLength(1)
@@ -56,7 +56,7 @@ param computeNodeImageResourceId string = '/subscriptions/xxx/resourceGroups/xxx
 param computeNodeOsDiskType DiskType = 'Standard_HDD'
 
 @description('The VM size of the compute nodes, all available VM sizes in Azure can be found at <a href=\'https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-windows-sizes\' target=\'_blank\'>Azure VM Sizes</a>. Note that some VM sizes in the list are only available in some particular locations. Please check the availability and the price of the VM sizes at https://azure.microsoft.com/pricing/details/virtual-machines/windows/ before deployment.')
-param computeNodeVMSize string = 'Standard_D3_v2'
+param computeNodeVMSize string = 'Standard_B2als_v2'
 
 @description('Specify whether you want to create the HPC nodes in an Azure availability set. Select \'AllNodes\' to create both head node(s) and compute nodes in an availability set; select \'ComputeNodes\' to only create compute nodes in an availability set; select \'Auto\' to only create RDMA capable nodes in availability set; select \'None\' not to create an availability set.')
 @allowed([
