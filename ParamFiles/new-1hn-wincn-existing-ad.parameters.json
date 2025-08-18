@@ -1,0 +1,111 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "hpcPackRelease": {
+            "value": "2019 Update 3"
+        },
+        "clusterName": {
+            "value": "hpc1"
+        },
+        "virtualNetworkResourceGroupName": {
+            "value": "hpcpack-lab1"
+        },
+        "virtualNetworkName": {
+            "value": "hpcpack-vnet"
+        },
+        "headNodeSubnetName": {
+            "value": "head"
+        },
+        "computeNodeSubnetName": {
+            "value": "compute"
+        },
+        "domainName": {
+            "value": "hpc.internal"
+        },
+        "domainOUPath": {
+            "value": ""
+        },
+        "headNodeOS": {
+            "value": "WindowsServer2022"
+        },
+        "headNodeImageResourceId": {
+            "value": ""
+        },
+        "headNodeOsDiskType": {
+            "value": "Standard_SSD"
+        },
+        "headNodeVMSize": {
+            "value": "Standard_B4as_v2"
+        },
+        "computeNodeNamePrefix": {
+            "value": "hpccompute"
+        },
+        "computeNodeNumber": {
+            "value": 1
+        },
+        "computeNodeImage": {
+            "value": "WindowsServer2022_Gen2"
+        },
+        "computeNodeImageResourceId": {
+            "value": ""
+        },
+        "computeNodeOsDiskType": {
+            "value": "Standard_SSD"
+        },
+        "computeNodeVMSize": {
+            "value": "Standard_B2als_v2"
+        },
+        "availabilitySetOption": {
+            "value": "None"
+        },
+        "adminUsername": {
+            "value": "vmadmin"
+        },
+        // "adminPassword": {
+        //     "value": ""
+        // },
+        "enableManagedIdentityOnHeadNode": {
+            "value": "Yes"
+        },
+        "createPublicIPAddressForHeadNode": {
+            "value": "Yes"
+        },
+        "enableAcceleratedNetworking": {
+            "value": "No"
+        },
+        "headNodeDataDiskCount": {
+            "value": 1
+        },
+        "headNodeDataDiskSize": {
+            "value": 64
+        },
+        "headNodeDataDiskType": {
+            "value": "Standard_SSD"
+        },
+        "computeNodeDataDiskCount": {
+            "value": 1
+        },
+        "computeNodeDataDiskSize": {
+            "value": 32
+        },
+        "computeNodeDataDiskType": {
+            "value": "Standard_SSD"
+        },
+        "useVmssForComputeNodes": {
+            "value": "No"
+        },
+        "useSpotInstanceForComputeNodes": {
+            "value": "No"
+        },
+        "autoInstallInfiniBandDriver": {
+            "value": "Yes"
+        },
+        "authenticationKey": {
+            "value": ""
+        },
+        "enableAzureMonitor": {
+            "value": "Yes"
+        }
+    }
+}
