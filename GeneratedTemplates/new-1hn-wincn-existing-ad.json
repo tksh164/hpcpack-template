@@ -6,7 +6,7 @@
     "_generator": {
       "name": "bicep",
       "version": "0.37.4.10188",
-      "templateHash": "17310407105593398881"
+      "templateHash": "14189822253325681429"
     }
   },
   "definitions": {
@@ -1579,7 +1579,7 @@
             "_generator": {
               "name": "bicep",
               "version": "0.37.4.10188",
-              "templateHash": "16268576872692338981"
+              "templateHash": "16434564854640497695"
             }
           },
           "definitions": {
@@ -1879,8 +1879,11 @@
               "apiVersion": "2023-04-01",
               "name": "[format('{0}PublicIp', parameters('hnName'))]",
               "location": "[resourceGroup().location]",
+              "sku": {
+                "name": "Standard"
+              },
               "properties": {
-                "publicIPAllocationMethod": "Dynamic",
+                "publicIPAllocationMethod": "Static",
                 "dnsSettings": {
                   "domainNameLabel": "[toLower(format('{0}{1}', parameters('hnName'), variables('publicIpSuffix')))]"
                 }
