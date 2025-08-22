@@ -38,7 +38,7 @@
        <img src="https://aka.ms/deploytoazurebutton"/>
    </a>
 
-5. Single head node cluster for Windows workloads with existing Active Directory Domain
+5. 📍Single head node cluster for Windows workloads with existing Active Directory Domain
 
    This template deploys an HPC Pack cluster with one **single** head node for Windows HPC workloads in an existing Active Directory Domain forest. The cluster includes one **single** head node with local databases (SQL server 2019 Express version), and a configurable number of **Windows** compute nodes. You can choose not to create public IP address for the head node if you have a virtual network with Express Route configured and you want to join the cluster to your on-premises Active Directory Domain.
 
